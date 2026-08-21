@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paula Catalina Cuervo Avendaño | Professional Assistant & Digital Operations</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#F0F5FF',
+                            100: '#E0EAFF',
+                            500: '#3B82F6',
+                            600: '#2563EB',
+                            700: '#1D4ED8',
+                            800: '#1E40AF',
+                            900: '#0F172A',
+                            accent: '#4F46E5',
+                            dark: '#090D16'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        
+        .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0F172A 0%, #3B82F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-badge {
+            background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94A3B8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748B;
+        }
+
+        /* Print Styles for CV Preview */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-cv, #printable-cv * {
+                visibility: visible;
+            }
+            #printable-cv {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex flex-col group">
+                    <span class="font-display font-extrabold text-lg tracking-tight text-slate-900 group-hover:text-brand-600 transition-colors">
+                        PAULA CATALINA
+                    </span>
+                    <span class="text-xs font-semibold tracking-widest text-slate-500 uppercase">
+                        CUERVO AVENDAÑO
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-medium text-slate-600">
+                    <a href="#home" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Inicio" data-lang-en="Home">Inicio</a>
+                    <a href="#about" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Sobre mí" data-lang-en="About Me">Sobre mí</a>
+                    <a href="#experience" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Experiencia" data-lang-en="Experience">Experiencia</a>
+                    <a href="#services" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Servicios" data-lang-en="Services">Servicios</a>
+                    <a href="#tools" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Herramientas" data-lang-en="Tools">Herramientas</a>
+                    <a href="#portfolio" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Portafolio" data-lang-en="Portfolio">Portafolio</a>
+                    <a href="#education" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Formación" data-lang-en="Education">Formación</a>
+                    <a href="#contact" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-slate-100 transition-all" data-lang-es="Contacto" data-lang-en="Contact">Contacto</a>
+                </nav>
+
+                <!-- Right Action Bar & Language Switcher -->
+                <div class="hidden sm:flex items-center space-x-4">
+                    <!-- Language Switcher Pill -->
+                    <div class="bg-slate-100 p-1 rounded-full border border-slate-200 flex items-center text-xs font-bold">
+                        <button id="lang-es-btn" onclick="setLanguage('es')" class="px-3 py-1.5 rounded-full transition-all duration-200 bg-white text-slate-900 shadow-sm">
+                            ES
+                        </button>
+                        <button id="lang-en-btn" onclick="setLanguage('en')" class="px-3 py-1.5 rounded-full transition-all duration-200 text-slate-500 hover:text-slate-900">
+                            EN
+                        </button>
+                    </div>
+
+                    <!-- Contact CTA Button -->
+                    <a href="#contact" class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-brand-600 rounded-lg shadow-sm transition-all duration-200" data-lang-es="Contactarme" data-lang-en="Contact Me">
+                        Contactarme
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center sm:hidden space-x-2">
+                    <div class="bg-slate-100 p-1 rounded-full border border-slate-200 flex items-center text-xs font-bold">
+                        <button onclick="setLanguage('es')" class="lang-es-mobile px-2 py-1 rounded-full text-slate-900 bg-white">ES</button>
+                        <button onclick="setLanguage('en')" class="lang-en-mobile px-2 py-1 rounded-full text-slate-500">EN</button>
+                    </div>
+                    <button id="mobile-menu-btn" class="p-2 text-slate-700 hover:text-brand-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-drawer" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Inicio" data-lang-en="Home">Inicio</a>
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Sobre mí" data-lang-en="About Me">Sobre mí</a>
+            <a href="#experience" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Experiencia" data-lang-en="Experience">Experiencia</a>
+            <a href="#services" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Servicios" data-lang-en="Services">Servicios</a>
+            <a href="#tools" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Herramientas" data-lang-en="Tools">Herramientas</a>
+            <a href="#portfolio" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Portafolio" data-lang-en="Portfolio">Portafolio</a>
+            <a href="#education" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Formación" data-lang-en="Education">Formación</a>
+            <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100" data-lang-es="Contacto" data-lang-en="Contact">Contacto</a>
+            <div class="pt-4 flex flex-col gap-2">
+                <button onclick="openCvModal()" class="w-full py-2.5 bg-slate-900 text-white text-center font-semibold rounded-lg text-sm">
+                    <i class="fa-solid fa-file-pdf mr-2"></i> <span data-lang-es="Ver / Descargar CV" data-lang-en="View / Download CV">Ver / Descargar CV</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="pt-28 lg:pt-36 pb-16 lg:pb-24 bg-gradient-to-b from-slate-50 via-white to-slate-50 relative overflow-hidden">
+        <!-- Background subtle decorative shapes -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-brand-50/50 blur-3xl -z-10 rounded-full"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Content Column -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    
+                    <!-- Availability Pill Badge -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-xs font-semibold text-slate-700">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span data-lang-es="Disponible para Roles Remotos e Internacionales" data-lang-en="Available for Remote & International Roles">Disponible para Roles Remotos e Internacionales</span>
+                    </div>
+
+                    <!-- Main Visual Name -->
+                    <div>
+                        <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-none">
+                            PAULA CATALINA <br>
+                            <span class="text-brand-600">CUERVO AVENDAÑO</span>
+                        </h1>
+                        <p class="mt-3 font-display text-lg sm:text-xl lg:text-2xl font-bold text-slate-700">
+                            Professional Assistant · Digital Operations · Executive Support · AI Productivity
+                        </p>
+                    </div>
+
+                    <!-- Core Value Proposition Statement -->
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed mx-auto lg:mx-0"
+                       data-lang-es="Ayudo a profesionales y equipos a mantenerse organizados, gestionar sus operaciones y trabajar de manera más eficiente utilizando herramientas digitales e inteligencia artificial."
+                       data-lang-en="I help professionals and teams stay organized, manage their operations, and work more efficiently through digital tools and AI.">
+                        Ayudo a profesionales y equipos a mantenerse organizados, gestionar sus operaciones y trabajar de manera más eficiente utilizando herramientas digitales e inteligencia artificial.
+                    </p>
+
+                    <!-- Key Differentiator Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-brand-600"></i> Colombia · Remote
+                        </span>
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100 flex items-center gap-1.5">
+                            <i class="fa-solid fa-language text-indigo-600"></i> English B2+ · Spanish Native
+                        </span>
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100 flex items-center gap-1.5">
+                            <i class="fa-solid fa-flag-usa text-emerald-600"></i> U.S. Customer & Team Support Experience
+                        </span>
+                    </div>
+
+                    <!-- Functional Expertise Pill Stream -->
+                    <div class="pt-2 flex flex-wrap justify-center lg:justify-start gap-1.5 text-xs font-medium text-slate-500">
+                        <span class="hover:text-slate-900 transition-colors">Operations</span> •
+                        <span class="hover:text-slate-900 transition-colors">Administrative Support</span> •
+                        <span class="hover:text-slate-900 transition-colors">Digital Workflows</span> •
+                        <span class="hover:text-slate-900 transition-colors">CRM</span> •
+                        <span class="hover:text-slate-900 transition-colors">AI-Assisted Productivity</span>
+                    </div>
+
+                    <!-- CTA Buttons Cluster -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                        <a href="#experience" class="px-6 py-3 bg-slate-900 hover:bg-brand-600 text-white font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-sm flex items-center gap-2">
+                            <span data-lang-es="Ver mi experiencia" data-lang-en="View My Experience">Ver mi experiencia</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <a href="#portfolio" class="px-6 py-3 bg-white hover:bg-slate-50 text-slate-800 font-semibold rounded-xl border border-slate-300 shadow-sm transition-all text-sm flex items-center gap-2">
+                            <span data-lang-es="Conoce mi trabajo" data-lang-en="Explore My Work">Conoce mi trabajo</span>
+                            <i class="fa-solid fa-laptop-code text-xs text-brand-600"></i>
+                        </a>
+                        <button onclick="openCvModal()" class="px-5 py-3 bg-brand-50 hover:bg-brand-100 text-brand-700 font-semibold rounded-xl border border-brand-200 transition-all text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-file-pdf"></i>
+                            <span data-lang-es="Descargar CV" data-lang-en="Download CV">Descargar CV</span>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Hero Right Card Highlight Column -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xl relative">
+                        
+                        <!-- Accent Top Corner Badge -->
+                        <div class="absolute -top-3 -right-3 bg-brand-600 text-white text-[10px] uppercase font-extrabold tracking-wider px-3 py-1 rounded-full shadow-md">
+                            Bilingual Specialist
+                        </div>
+
+                        <!-- Professional Photo Card Placeholder -->
+                        <div class="relative w-full aspect-square rounded-2xl bg-gradient-to-br from-slate-100 via-slate-200 to-slate-100 border border-slate-300/80 flex flex-col items-center justify-center overflow-hidden group shadow-inner">
+                            
+                            <!-- Placeholder Graphic Pattern -->
+                            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                            
+                            <div class="relative z-10 text-center p-6 space-y-3">
+                                <div class="w-24 h-24 mx-auto rounded-full bg-slate-900 text-white flex items-center justify-center text-3xl font-extrabold font-display shadow-lg border-2 border-white">
+                                    PC
+                                </div>
+                                <div class="space-y-1">
+                                    <p class="font-display font-bold text-slate-800 text-base">Paula Catalina Cuervo</p>
+                                    <p class="text-xs text-slate-500" data-lang-es="Foto Profesional / Profile Placeholder" data-lang-en="Professional Photo Area">Foto Profesional</p>
+                                </div>
+                                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-slate-700 text-xs font-semibold shadow-sm border border-slate-200">
+                                    <i class="fa-solid fa-circle-check text-brand-600"></i>
+                                    <span data-lang-es="Perfil Verificado & Candidata Senior" data-lang-en="Verified Profile & Senior Candidate">Perfil Verificado</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Competency Summary Grid -->
+                        <div class="mt-6 grid grid-cols-2 gap-3 text-center">
+                            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                                <div class="font-display font-bold text-slate-900 text-lg">B2+</div>
+                                <div class="text-[11px] text-slate-500 font-medium" data-lang-es="Nivel de Inglés" data-lang-en="English Level">Nivel de Inglés</div>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                                <div class="font-display font-bold text-slate-900 text-lg">4 Sem.</div>
+                                <div class="text-[11px] text-slate-500 font-medium" data-lang-es="Formación en Derecho" data-lang-en="Law Education">Formación en Derecho</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-20 bg-white border-y border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Sobre Mí" data-lang-en="About Me">Sobre Mí</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="Organización, Eficiencia y Soporte de Alto Nivel" data-lang-en="Organization, Efficiency & Executive Support">
+                    Organización, Eficiencia y Soporte de Alto Nivel
+                </h2>
+            </div>
+
+            <div class="mt-12 max-w-4xl mx-auto bg-slate-50 rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-sm relative">
+                <div class="space-y-6 text-slate-700 text-base sm:text-lg leading-relaxed">
+                    
+                    <p data-lang-es="Soy una profesional orientada a la organización, las operaciones y la tecnología, con experiencia en soporte ejecutivo y administrativo, coordinación de procesos, atención al cliente, CRM, gestión de tareas y apoyo a equipos y líderes."
+                       data-lang-en="I am an organization, operations, and technology-oriented professional with experience in executive and administrative support, process coordination, customer support, CRM, task management, and supporting teams and leaders.">
+                        Soy una profesional orientada a la organización, las operaciones y la tecnología, con experiencia en soporte ejecutivo y administrativo, coordinación de procesos, atención al cliente, CRM, gestión de tareas y apoyo a equipos y líderes.
+                    </p>
+
+                    <p data-lang-es="Me caracterizo por ser organizada, proactiva, adaptable y orientada a la solución de problemas. Tengo experiencia trabajando con herramientas digitales como ClickUp, Slack, Notion, Google Workspace, Microsoft 365, Excel y plataformas CRM, además de utilizar inteligencia artificial para mejorar procesos y productividad."
+                       data-lang-en="I am highly organized, proactive, adaptable, and solution-driven. I have hands-on experience working with digital tools such as ClickUp, Slack, Notion, Google Workspace, Microsoft 365, Excel, and CRM platforms, alongside leveraging artificial intelligence to streamline processes and maximize productivity.">
+                        Me caracterizo por ser organizada, proactiva, adaptable y orientada a la solución de problemas. Tengo experiencia trabajando con herramientas digitales como ClickUp, Slack, Notion, Google Workspace, Microsoft 365, Excel y plataformas CRM, además de utilizar inteligencia artificial para mejorar procesos y productividad.
+                    </p>
+
+                    <p data-lang-es="También cuento con experiencia profesional atendiendo y apoyando clientes en inglés dentro de un entorno relacionado con Estados Unidos."
+                       data-lang-en="I also have practical professional experience assisting and supporting clients in English within a U.S.-focused environment.">
+                        También cuento con experiencia profesional atendiendo y apoyando clientes en inglés dentro de un entorno relacionado con Estados Unidos.
+                    </p>
+
+                    <!-- Academic Highlight Box -->
+                    <div class="p-4 sm:p-5 bg-white rounded-xl border border-slate-200 shadow-sm flex items-start gap-4">
+                        <div class="p-3 bg-brand-50 text-brand-600 rounded-lg shrink-0">
+                            <i class="fa-solid fa-graduation-cap text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-slate-900 text-sm sm:text-base" data-lang-es="Formación Complementaria en Derecho" data-lang-en="Complementary Academic Legal Background">
+                                Formación Complementaria en Derecho
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-1" 
+                               data-lang-es="Mi formación académica en Derecho complementa mi perfil con habilidades de análisis, investigación, organización de información y pensamiento crítico."
+                               data-lang-en="My academic background in Law complements my professional profile with strong skills in analysis, research, information organization, and critical thinking.">
+                                Mi formación académica en Derecho complementa mi perfil con habilidades de análisis, investigación, organización de información y pensamiento crítico.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERNATIONAL & ENGLISH EXPERIENCE HIGHLIGHT -->
+    <section class="py-16 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-400 bg-slate-800 px-3 py-1 rounded-full border border-slate-700"
+                      data-lang-es="Ventaja Competitiva Internacional" data-lang-en="International Competitive Advantage">
+                    Ventaja Competitiva Internacional
+                </span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold" 
+                    data-lang-es="Experiencia Internacional y Comunicación en Inglés" 
+                    data-lang-en="International & English Communication Experience">
+                    Experiencia Internacional y Comunicación en Inglés
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed"
+                   data-lang-es="Experiencia profesional apoyando clientes y equipos en inglés, con capacidad para mantener una comunicación clara y profesional, gestionar solicitudes, realizar seguimiento y brindar soporte remoto en entornos internacionales."
+                   data-lang-en="Professional experience supporting customers and teams in English, with the ability to communicate clearly and professionally, manage requests, follow up on tasks, and provide remote support in international environments.">
+                    Experiencia profesional apoyando clientes y equipos en inglés, con capacidad para mantener una comunicación clara y profesional, gestionar solicitudes, realizar seguimiento y brindar soporte remoto en entornos internacionales.
+                </p>
+            </div>
+
+            <!-- 3 Key English Cards -->
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white" data-lang-es="English Customer Support" data-lang-en="English Customer Support">
+                        English Customer Support
+                    </h3>
+                    <p class="text-xs text-slate-300 mt-2 leading-relaxed" data-lang-es="Comunicación profesional y fluida con clientes en idioma inglés para resolución de solicitudes y seguimiento." data-lang-en="Professional customer communication in English for inquiry resolution and high-satisfaction follow-up.">
+                        Comunicación profesional y fluida con clientes en idioma inglés para resolución de solicitudes y seguimiento.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-flag-usa"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white" data-lang-es="U.S. Customer Experience" data-lang-en="U.S. Customer Experience">
+                        U.S. Customer Experience
+                    </h3>
+                    <p class="text-xs text-slate-300 mt-2 leading-relaxed" data-lang-es="Experiencia práctica apoyando operaciones y atención a usuarios en entornos vinculados a EE. UU." data-lang-en="Direct experience supporting customer operations and service delivery for U.S.-based environments.">
+                        Experiencia práctica apoyando operaciones y atención a usuarios en entornos vinculados a EE. UU.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white" data-lang-es="Bilingual Communication" data-lang-en="Bilingual Communication">
+                        Bilingual Communication
+                    </h3>
+                    <p class="text-xs text-slate-300 mt-2 leading-relaxed" data-lang-es="Español Nativo + Inglés B2+ Upper-Intermediate. Fluidez profesional oral y escrita para trabajo remoto." data-lang-en="Spanish Native + English B2+ Upper-Intermediate. Professional oral and written fluency for global remote work.">
+                        Español Nativo + Inglés B2+ Upper-Intermediate. Fluidez profesional oral y escrita para trabajo remoto.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Trayectoria Laboral" data-lang-en="Work History">
+                    Trayectoria Laboral
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="Experiencia Profesional" data-lang-en="Professional Experience">
+                    Experiencia Profesional
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base" data-lang-es="Historial comprobado en operaciones digitales, soporte ejecutivo, gestión de clientes y productividad." data-lang-en="Proven track record in digital operations, executive support, client management, and productivity systems.">
+                    Historial comprobado en operaciones digitales, soporte ejecutivo, gestión de clientes y productividad.
+                </p>
+            </div>
+
+            <!-- Timeline Container -->
+            <div class="mt-16 max-w-5xl mx-auto space-y-8">
+
+                <!-- EXPERIENCE 01: Arthur Phi SAS -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2.5 py-1 rounded-md">
+                                Executive & Operations Leadership Support
+                            </span>
+                            <h3 class="font-display font-extrabold text-xl text-slate-900 mt-2">
+                                Chief of Staff / Operations & Digital Support
+                            </h3>
+                            <p class="text-sm font-semibold text-slate-700">Arthur Phi SAS</p>
+                        </div>
+                        <div class="text-left md:text-right shrink-0">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">
+                                <i class="fa-regular fa-calendar"></i>
+                                <span data-lang-es="Operaciones & Gestión Ejecutiva" data-lang-en="Operations & Executive Management">Operaciones & Gestión Ejecutiva</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p data-lang-es="Soporte ejecutivo de alto nivel y coordinación operacional directa para el liderazgo. Gestión diaria de operaciones, coordinación de múltiples líneas de trabajo, priorización estratégica de tareas y aseguramiento de deadlines."
+                           data-lang-en="High-level executive support and direct operational coordination for leadership. Daily operations management, multi-stream project tracking, strategic task prioritization, and deadline accountability.">
+                            Soporte ejecutivo de alto nivel y coordinación operacional directa para el liderazgo. Gestión diaria de operaciones, coordinación de múltiples líneas de trabajo, priorización estratégica de tareas y aseguramiento de deadlines.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs">
+                            <div class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-brand-600 mt-0.5"></i>
+                                <span data-lang-es="Estructuración de workflows digitales en ClickUp, Slack y Notion." data-lang-en="Structuring digital workflows across ClickUp, Slack, and Notion.">Estructuración de workflows digitales en ClickUp, Slack y Notion.</span>
+                            </div>
+                            <div class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-brand-600 mt-0.5"></i>
+                                <span data-lang-es="Gestión de información y documentación en Google Workspace & Microsoft 365." data-lang-en="Information and documentation management on Google Workspace & Microsoft 365.">Gestión de información y documentación en Google Workspace & Microsoft 365.</span>
+                            </div>
+                            <div class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-brand-600 mt-0.5"></i>
+                                <span data-lang-es="Coordinación y seguimiento de tareas entre equipos colaboradores." data-lang-en="Cross-functional team coordination and task follow-up.">Coordinación y seguimiento de tareas entre equipos colaboradores.</span>
+                            </div>
+                            <div class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-brand-600 mt-0.5"></i>
+                                <span data-lang-es="Implementación de herramientas IA para optimizar procesos repetitivos." data-lang-en="Leveraging AI tools to streamline repetitive operational tasks.">Implementación de herramientas IA para optimizar procesos repetitivos.</span>
+                            </div>
+                        </div>
+
+                        <!-- Skill Tags -->
+                        <div class="pt-4 flex flex-wrap gap-2 border-t border-slate-100">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">ClickUp</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Slack</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Notion</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Google Workspace</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Microsoft 365</span>
+                            <span class="px-2.5 py-1 bg-brand-50 text-brand-700 rounded-md text-xs font-semibold">AI Productivity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE 02: Avanza Digital Marketing LLC -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">
+                                Remote Operations & CRM Support
+                            </span>
+                            <h3 class="font-display font-extrabold text-xl text-slate-900 mt-2">
+                                Virtual Assistant – Appointment Setter & CRM Support
+                            </h3>
+                            <p class="text-sm font-semibold text-slate-700">Avanza Digital Marketing LLC</p>
+                        </div>
+                        <div class="text-left md:text-right shrink-0">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-semibold">
+                                <i class="fa-regular fa-calendar"></i>
+                                <span data-lang-es="Abril 2026 – Presente / Activo" data-lang-en="April 2026 – Present / Active">Abril 2026 – Presente</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p data-lang-es="Soporte administrativo remoto en agendamiento de citas, gestión de pipeline de leads en plataformas CRM y seguimiento continuo a más de 70 potenciales clientes. Trabajo autónomo con alta confiabilidad y comunicación oportuna."
+                           data-lang-en="Remote administrative support for appointment scheduling, sales pipeline lead management in CRM platforms, and active follow-up for 70+ prospects. High level of autonomy, reliability, and clear communication.">
+                            Soporte administrativo remoto en agendamiento de citas, gestión de pipeline de leads en plataformas CRM y seguimiento continuo a más de 70 potenciales clientes. Trabajo autónomo con alta confiabilidad y comunicación oportuna.
+                        </p>
+                        
+                        <div class="pt-4 flex flex-wrap gap-2 border-t border-slate-100">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">CRM Pipeline</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Appointment Setting</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">70+ Leads Management</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Remote Administrative Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE 03: Hill Seven LLC (U.S. Focus) -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border-2 border-indigo-100 shadow-sm hover:shadow-md transition-all relative">
+                    <!-- Accent Badge -->
+                    <div class="absolute top-4 right-4 hidden sm:flex items-center gap-1.5 px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-extrabold border border-indigo-200">
+                        <i class="fa-solid fa-flag-usa"></i> U.S. Customer Support Experience
+                    </div>
+
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-6">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">
+                                    Customer Support & Service
+                                </span>
+                                <span class="sm:hidden text-[10px] font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-2 py-0.5 rounded">
+                                    U.S. Experience
+                                </span>
+                            </div>
+                            <h3 class="font-display font-extrabold text-xl text-slate-900 mt-2">
+                                Customer Support / Customer Service
+                            </h3>
+                            <p class="text-sm font-semibold text-slate-700">Hill Seven LLC — U.S. Environment Experience</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p data-lang-es="Atención al cliente y comunicación profesional en idioma inglés para atención de requerimientos, resolución de incidentes, seguimiento de casos y mantenimiento de relaciones con clientes en un entorno enfocado en Estados Unidos."
+                           data-lang-en="Customer support and professional English-language communication for inquiry handling, issue resolution, case follow-up, and relationship management in a U.S.-focused business environment.">
+                            Atención al cliente y comunicación profesional en idioma inglés para atención de requerimientos, resolución de incidentes, seguimiento de casos y mantenimiento de relaciones con clientes en un entorno enfocado en Estados Unidos.
+                        </p>
+
+                        <!-- Highlights -->
+                        <div class="flex flex-wrap items-center gap-2 pt-2">
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-800 rounded-md text-xs font-bold border border-indigo-100">
+                                <i class="fa-solid fa-comment-dots mr-1"></i> Professional English Communication
+                            </span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">
+                                Issue Resolution & Follow-Up
+                            </span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">
+                                Remote Customer Relations
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE 04: Mundo Hermosa Mujeres S.A. -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
+                                Commercial Operations & Wholesale Client Management
+                            </span>
+                            <h3 class="font-display font-extrabold text-xl text-slate-900 mt-2">
+                                Wholesale Sales & Client Support Specialist
+                            </h3>
+                            <p class="text-sm font-semibold text-slate-700">Mundo Hermosa Mujeres S.A.</p>
+                        </div>
+                        <div class="text-left md:text-right shrink-0">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">
+                                <i class="fa-regular fa-calendar"></i> Octubre 2025 – Enero 2026
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p data-lang-es="Gestión de cuentas de clientes mayoristas, soporte en ventas internacionales, coordinación de órdenes, catálogo de productos y seguimiento comercial mediante plataformas CRM y herramientas digitales operativas."
+                           data-lang-en="Wholesale client account management, international sales support, order processing coordination, product catalog oversight, and sales pipeline follow-up using CRM and digital workflow tools.">
+                            Gestión de cuentas de clientes mayoristas, soporte en ventas internacionales, coordinación de órdenes, catálogo de productos y seguimiento comercial mediante plataformas CRM y herramientas digitales operativas.
+                        </p>
+
+                        <div class="pt-4 flex flex-wrap gap-2 border-t border-slate-100">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Wholesale Account Management</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">Order Coordination</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">International Client Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ADDITIONAL EXPERIENCE COMPACT PROGRESSION SUMMARY -->
+                <div class="p-6 bg-slate-900 rounded-2xl text-white space-y-3">
+                    <div class="flex items-center gap-2 text-brand-400 font-bold text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span data-lang-es="Evolución Profesional Continua" data-lang-en="Continuous Professional Progression">Evolución Profesional Continua</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"
+                       data-lang-es="Trayectoria construida sobre una sólida base de atención al cliente y centros de interacción, evolucionando progresivamente hacia el liderazgo de equipos, la gestión operacional, el soporte ejecutivo de alto nivel y la integración de inteligencia artificial."
+                       data-lang-en="Career foundation built on strong customer service and contact center operations, steadily evolving into team leadership, operational management, executive support, and AI integration.">
+                        Trayectoria construida sobre una sólida base de atención al cliente y centros de interacción, evolucionando progresivamente hacia el liderazgo de equipos, la gestión operacional, el soporte ejecutivo de alto nivel y la integración de inteligencia artificial.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-2 pt-1 text-[11px] font-semibold text-slate-300">
+                        <span class="px-2 py-0.5 bg-slate-800 rounded">Customer Service</span> →
+                        <span class="px-2 py-0.5 bg-slate-800 rounded">Team Leadership</span> →
+                        <span class="px-2 py-0.5 bg-slate-800 rounded">Operations</span> →
+                        <span class="px-2 py-0.5 bg-slate-800 rounded">Executive Support</span> →
+                        <span class="px-2 py-0.5 bg-brand-600 text-white rounded">AI Digital Operations</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES / HOW I CAN HELP SECTION -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Áreas de Solución" data-lang-en="Solution Areas">
+                    Áreas de Solución
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="¿En qué puedo ayudarte?" data-lang-en="How Can I Help?">
+                    ¿En qué puedo ayudarte?
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base"
+                   data-lang-es="Servicios enfocados en liberar tiempo para líderes y optimizar la operación de equipos."
+                   data-lang-en="Services designed to free up time for leaders and optimize team operations.">
+                    Servicios enfocados en liberar tiempo para líderes y optimizar la operación de equipos.
+                </p>
+            </div>
+
+            <!-- 6 Services Grid -->
+            <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 01 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg">
+                        01
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="Executive & Administrative Support" data-lang-en="Executive & Administrative Support">
+                        Executive & Administrative Support
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Organización de agenda, tareas, reuniones, documentos, información y prioridades."
+                       data-lang-en="Calendar, task, meeting, document, information, and priority management.">
+                        Organización de agenda, tareas, reuniones, documentos, información y prioridades.
+                    </p>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg">
+                        02
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="Operations Support" data-lang-en="Operations Support">
+                        Operations Support
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Seguimiento de procesos, proyectos, pendientes, deadlines y coordinación de actividades."
+                       data-lang-en="Process, project, task, deadline, and activity coordination.">
+                        Seguimiento de procesos, proyectos, pendientes, deadlines y coordinación de actividades.
+                    </p>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg">
+                        03
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="Digital Workflow Management" data-lang-en="Digital Workflow Management">
+                        Digital Workflow Management
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Organización de workflows y sistemas de trabajo utilizando ClickUp, Slack, Notion y otras herramientas digitales."
+                       data-lang-en="Workflow and work-system organization using ClickUp, Slack, Notion, and other digital tools.">
+                        Organización de workflows y sistemas de trabajo utilizando ClickUp, Slack, Notion y otras herramientas digitales.
+                    </p>
+                </div>
+
+                <!-- Card 04 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg">
+                        04
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="CRM & Client Support" data-lang-en="CRM & Client Support">
+                        CRM & Client Support
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Gestión de clientes, leads, seguimiento comercial y organización de información."
+                       data-lang-en="Client management, lead tracking, sales follow-up, and information organization.">
+                        Gestión de clientes, leads, seguimiento comercial y organización de información.
+                    </p>
+                </div>
+
+                <!-- Card 05 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4 border-brand-200 bg-brand-50/30">
+                    <div class="w-12 h-12 rounded-xl bg-brand-600 text-white flex items-center justify-center font-display font-extrabold text-lg shadow-md">
+                        05
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="AI & Productivity" data-lang-en="AI & Productivity">
+                        AI & Productivity
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Uso de inteligencia artificial para organizar información, crear procesos, resumir contenido, generar ideas y mejorar la productividad."
+                       data-lang-en="Using AI to organize information, create processes, summarize content, develop ideas, and improve productivity.">
+                        Uso de inteligencia artificial para organizar información, crear procesos, resumir contenido, generar ideas y mejorar la productividad.
+                    </p>
+                </div>
+
+                <!-- Card 06 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 card-hover space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-display font-extrabold text-lg">
+                        06
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900" data-lang-es="Team & Communication Support" data-lang-en="Team & Communication Support">
+                        Team & Communication Support
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed"
+                       data-lang-es="Coordinación, comunicación y seguimiento de tareas entre equipos y colaboradores."
+                       data-lang-en="Team coordination, communication, and task follow-up across collaborators and workstreams.">
+                        Coordinación, comunicación y seguimiento de tareas entre equipos y colaboradores.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLS & TECHNOLOGY SECTION -->
+    <section id="tools" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Stack Digital" data-lang-en="Digital Stack">
+                    Stack Digital
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="Herramientas y Tecnología" data-lang-en="Tools & Technology">
+                    Herramientas y Tecnología
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base" data-lang-es="Ecosistema digital dominado para la gestión de tareas, CRM, colaboración e inteligencia artificial." data-lang-en="Digital ecosystem used for task management, CRM, collaboration, and AI workflows.">
+                    Ecosistema digital dominado para la gestión de tareas, CRM, colaboración e inteligencia artificial.
+                </p>
+            </div>
+
+            <div class="mt-14 max-w-5xl mx-auto space-y-8">
+
+                <!-- Category 1: Project & Operations -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="font-display font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-brand-600"></i> Project & Operations
+                    </h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-brand-50 hover:text-brand-700 transition-colors">
+                            <i class="fa-solid fa-check-double text-slate-400 mr-1.5"></i> ClickUp
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-brand-50 hover:text-brand-700 transition-colors">
+                            <i class="fa-solid fa-note-sticky text-slate-400 mr-1.5"></i> Notion
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-brand-50 hover:text-brand-700 transition-colors">
+                            <i class="fa-brands fa-slack text-slate-400 mr-1.5"></i> Slack
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 2: Productivity -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="font-display font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-briefcase text-emerald-600"></i> Productivity
+                    </h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-emerald-50 hover:text-emerald-700 transition-colors">
+                            <i class="fa-brands fa-google text-slate-400 mr-1.5"></i> Google Workspace
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-emerald-50 hover:text-emerald-700 transition-colors">
+                            <i class="fa-brands fa-microsoft text-slate-400 mr-1.5"></i> Microsoft 365
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-emerald-50 hover:text-emerald-700 transition-colors">
+                            <i class="fa-solid fa-file-excel text-slate-400 mr-1.5"></i> Excel
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 3: CRM & Business -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="font-display font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-users-gear text-indigo-600"></i> CRM & Business
+                    </h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-indigo-50 hover:text-indigo-700 transition-colors">
+                            <i class="fa-solid fa-diagram-project text-slate-400 mr-1.5"></i> Kommo
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-indigo-50 hover:text-indigo-700 transition-colors">
+                            <i class="fa-solid fa-boxes-stacked text-slate-400 mr-1.5"></i> Odoo
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold hover:bg-indigo-50 hover:text-indigo-700 transition-colors">
+                            <i class="fa-solid fa-address-card text-slate-400 mr-1.5"></i> CRM Platforms
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 4: AI & Technology -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="font-display font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-robot text-purple-600"></i> AI & Technology
+                    </h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-800 rounded-lg text-xs font-semibold border border-purple-100">
+                            <i class="fa-solid fa-bolt text-purple-500 mr-1.5"></i> ChatGPT & Prompting
+                        </span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-800 rounded-lg text-xs font-semibold border border-purple-100">
+                            <i class="fa-solid fa-wand-magic-sparkles text-purple-500 mr-1.5"></i> AI Tools
+                        </span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-800 rounded-lg text-xs font-semibold border border-purple-100">
+                            <i class="fa-brands fa-aws text-purple-500 mr-1.5"></i> AWS Artificial Intelligence
+                        </span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-800 rounded-lg text-xs font-semibold border border-purple-100">
+                            <i class="fa-solid fa-cloud text-purple-500 mr-1.5"></i> AWS Cloud Computing
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 5: Creative & Digital -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="font-display font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-palette text-amber-600"></i> Creative & Digital
+                    </h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold">
+                            <i class="fa-solid fa-pen-nib text-slate-400 mr-1.5"></i> Canva
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold">
+                            <i class="fa-brands fa-shopify text-slate-400 mr-1.5"></i> Shopify
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold">
+                            <i class="fa-brands fa-wordpress text-slate-400 mr-1.5"></i> WordPress
+                        </span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 rounded-lg text-xs font-semibold">
+                            <i class="fa-solid fa-cart-shopping text-slate-400 mr-1.5"></i> WooCommerce
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AI & DIGITAL PRODUCTIVITY FEATURE -->
+    <section class="py-20 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="px-3 py-1 bg-brand-500/20 text-brand-300 rounded-full text-xs font-extrabold uppercase tracking-widest border border-brand-500/30">
+                        AI-Powered Professional Assistant
+                    </span>
+                    
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold" data-lang-es="IA y Productividad Digital" data-lang-en="AI & Digital Productivity">
+                        IA y Productividad Digital
+                    </h2>
+
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed"
+                       data-lang-es="Utilizo herramientas de inteligencia artificial y plataformas digitales para organizar información, estructurar procesos, crear workflows, resumir contenido, desarrollar ideas, mejorar la productividad y optimizar tareas repetitivas."
+                       data-lang-en="I use AI and digital platforms to organize information, structure processes, build workflows, summarize content, develop ideas, improve productivity, and streamline repetitive tasks.">
+                        Utilizo herramientas de inteligencia artificial y plataformas digitales para organizar información, estructurar procesos, crear workflows, resumir contenido, desarrollar ideas, mejorar la productividad y optimizar tareas repetitivas.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-bolt text-brand-400"></i> Information Organization
+                        </div>
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-diagram-next text-brand-400"></i> Workflow Creation
+                        </div>
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-bars-staggered text-brand-400"></i> Task Structuring
+                        </div>
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass text-brand-400"></i> AI-Assisted Research
+                        </div>
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-file-contract text-brand-400"></i> Content Summarization
+                        </div>
+                        <div class="p-3 bg-slate-800/90 rounded-xl border border-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-gears text-brand-400"></i> Process Improvement
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workflow UI Demonstration Graphic -->
+                <div class="lg:col-span-6 bg-slate-800 p-6 sm:p-8 rounded-3xl border border-slate-700 shadow-2xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                            <span class="text-xs font-mono text-slate-400 ml-2">ai-operations-pipeline.json</span>
+                        </div>
+                        <span class="text-[10px] bg-slate-700 text-slate-300 font-bold px-2 py-0.5 rounded">Active Assistant Workflow</span>
+                    </div>
+
+                    <div class="space-y-3 font-mono text-xs">
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-700 text-slate-300">
+                            <span class="text-brand-400">INPUT:</span> Raw meeting notes & disorganized daily action items.
+                        </div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-700 text-slate-300">
+                            <span class="text-amber-400">AI PROCESS:</span> Prompt engineering for key summary, priority tagging & assignees.
+                        </div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-700 text-slate-300">
+                            <span class="text-emerald-400">OUTPUT:</span> Structured ClickUp task list, automated Slack updates & executive calendar blocks.
+                        </div>
+                    </div>
+
+                    <div class="pt-2 text-center text-xs text-slate-400 font-sans italic" data-lang-es="Optimización de tiempo operativo de hasta un 40% mediante asistencia inteligente." data-lang-en="Up to 40% operational time optimization via intelligent digital workflows.">
+                        Optimización de tiempo operativo de hasta un 40% mediante asistencia inteligente.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Sistemas Demostrables" data-lang-en="Demonstrable Systems">
+                    Sistemas Demostrables
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="Selected Work & Systems" data-lang-en="Selected Work & Systems">
+                    Selected Work & Systems
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base" data-lang-es="Ejemplos de organización de procesos, estructuras operativas y flujos digitales que Paula puede estructurar." data-lang-en="Demonstrations of process organization, operational structures, and digital workflows built by Paula.">
+                    Ejemplos de organización de procesos, estructuras operativas y flujos digitales que Paula puede estructurar.
+                </p>
+            </div>
+
+            <!-- Portfolio Cards Grid -->
+            <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Portfolio 01 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col justify-between">
+                    <div class="p-6 space-y-3">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-100">
+                            Portfolio Demonstration
+                        </span>
+                        <h3 class="font-display font-bold text-xl text-slate-900">
+                            ClickUp Workflow Organization
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-lang-es="Estructura de proyectos, tareas, prioridades, deadlines, asignación de responsables y visibilidad operacional transparente." data-lang-en="Project structure, tasks, priorities, deadlines, team assignees, and transparent operational status tracking.">
+                            Estructura de proyectos, tareas, prioridades, deadlines, asignación de responsables y visibilidad operacional transparente.
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openPortfolioModal('clickup')" class="w-full py-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold rounded-lg text-xs border border-slate-300 transition-colors flex items-center justify-center gap-2">
+                            <span data-lang-es="Ver Estructura" data-lang-en="View Architecture">Ver Estructura</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio 02 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col justify-between">
+                    <div class="p-6 space-y-3">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-100">
+                            Portfolio Demonstration
+                        </span>
+                        <h3 class="font-display font-bold text-xl text-slate-900">
+                            Digital Operations System
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-lang-es="Integración fluida de ClickUp + Slack + Notion + Google Workspace para sostener una operación de trabajo remoto altamente estructurada." data-lang-en="Seamless integration of ClickUp + Slack + Notion + Google Workspace to maintain a highly structured remote work ecosystem.">
+                            Integración fluida de ClickUp + Slack + Notion + Google Workspace para sostener una operación de trabajo remoto altamente estructurada.
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openPortfolioModal('digital')" class="w-full py-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold rounded-lg text-xs border border-slate-300 transition-colors flex items-center justify-center gap-2">
+                            <span data-lang-es="Ver Estructura" data-lang-en="View Architecture">Ver Estructura</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio 03 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col justify-between">
+                    <div class="p-6 space-y-3">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-100">
+                            Portfolio Demonstration
+                        </span>
+                        <h3 class="font-display font-bold text-xl text-slate-900">
+                            CRM & Lead Management
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-lang-es="Organización de embudos de clientes, seguimiento a más de 70 potenciales clientes, registro de interacciones y pipeline organizado." data-lang-en="Lead pipeline organization, active follow-up for 70+ prospects, communication logging, and conversion status tracking.">
+                            Organización de embudos de clientes, seguimiento a más de 70 potenciales clientes, registro de interacciones y pipeline organizado.
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openPortfolioModal('crm')" class="w-full py-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold rounded-lg text-xs border border-slate-300 transition-colors flex items-center justify-center gap-2">
+                            <span data-lang-es="Ver Estructura" data-lang-en="View Architecture">Ver Estructura</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio 04 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col justify-between">
+                    <div class="p-6 space-y-3">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-100">
+                            Portfolio Demonstration
+                        </span>
+                        <h3 class="font-display font-bold text-xl text-slate-900">
+                            AI-Assisted Productivity
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-lang-es="Sistemas de resúmenes de información, generación de borradores, apoyo en investigación, estructuración de prompts y tareas." data-lang-en="Information summarization engines, draft generation, research assistance, prompt library design, and task planning.">
+                            Sistemas de resúmenes de información, generación de borradores, apoyo en investigación, estructuración de prompts y tareas.
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openPortfolioModal('ai')" class="w-full py-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold rounded-lg text-xs border border-slate-300 transition-colors flex items-center justify-center gap-2">
+                            <span data-lang-es="Ver Estructura" data-lang-en="View Architecture">Ver Estructura</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio 05 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col justify-between">
+                    <div class="p-6 space-y-3">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-100">
+                            Portfolio Demonstration
+                        </span>
+                        <h3 class="font-display font-bold text-xl text-slate-900">
+                            Administrative Organization
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed" data-lang-es="Gestión limpia de agendas ejecutivas, priorización de tiempo, archivo documental y listas de seguimiento sin fricción." data-lang-en="Clean executive calendar management, priority scheduling frameworks, document archiving, and follow-up systems.">
+                            Gestión limpia de agendas ejecutivas, priorización de tiempo, archivo documental y listas de seguimiento sin fricción.
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openPortfolioModal('admin')" class="w-full py-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold rounded-lg text-xs border border-slate-300 transition-colors flex items-center justify-center gap-2">
+                            <span data-lang-es="Ver Estructura" data-lang-en="View Architecture">Ver Estructura</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS & EDUCATION SECTION -->
+    <section id="education" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Left: Certifications Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100"
+                              data-lang-es="Aprendizaje Continuo" data-lang-en="Continuous Learning">
+                            Aprendizaje Continuo
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2"
+                            data-lang-es="Certificaciones & Capacitación" data-lang-en="Certifications & Continuous Learning">
+                            Certificaciones & Capacitación
+                        </h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        
+                        <!-- Cert 01 -->
+                        <div class="p-5 bg-white rounded-xl border border-slate-200 shadow-sm flex items-start justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] font-extrabold uppercase text-purple-600 bg-purple-50 px-2 py-0.5 rounded">
+                                    AI & Technology
+                                </span>
+                                <h4 class="font-display font-bold text-slate-900 text-sm sm:text-base">
+                                    AWS Artificial Intelligence General Program
+                                </h4>
+                                <p class="text-xs font-semibold text-slate-600">AWS (Amazon Web Services)</p>
+                            </div>
+                            <span class="shrink-0 px-2.5 py-1 bg-emerald-50 text-emerald-700 text-[11px] font-bold rounded-full">
+                                Completed
+                            </span>
+                        </div>
+
+                        <!-- Cert 02 -->
+                        <div class="p-5 bg-white rounded-xl border border-slate-200 shadow-sm flex items-start justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] font-extrabold uppercase text-purple-600 bg-purple-50 px-2 py-0.5 rounded">
+                                    Cloud & Infrastructure
+                                </span>
+                                <h4 class="font-display font-bold text-slate-900 text-sm sm:text-base">
+                                    AWS Cloud Computing General Program
+                                </h4>
+                                <p class="text-xs font-semibold text-slate-600">AWS (Amazon Web Services)</p>
+                            </div>
+                            <span class="shrink-0 px-2.5 py-1 bg-emerald-50 text-emerald-700 text-[11px] font-bold rounded-full">
+                                Completed
+                            </span>
+                        </div>
+
+                        <!-- Cert 03 -->
+                        <div class="p-5 bg-white rounded-xl border border-slate-200 shadow-sm flex items-start justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] font-extrabold uppercase text-brand-600 bg-brand-50 px-2 py-0.5 rounded">
+                                    AI Automation
+                                </span>
+                                <h4 class="font-display font-bold text-slate-900 text-sm sm:text-base">
+                                    Automatiza tu trabajo con inteligencia artificial
+                                </h4>
+                                <p class="text-xs font-semibold text-slate-600">Aztec Academy</p>
+                            </div>
+                            <span class="shrink-0 px-2.5 py-1 bg-emerald-50 text-emerald-700 text-[11px] font-bold rounded-full">
+                                Completed
+                            </span>
+                        </div>
+
+                        <!-- Cert 04 -->
+                        <div class="p-5 bg-white rounded-xl border border-slate-200 shadow-sm flex items-start justify-between gap-4 border-l-4 border-l-amber-500">
+                            <div class="space-y-1">
+                                <span class="text-[10px] font-extrabold uppercase text-amber-700 bg-amber-50 px-2 py-0.5 rounded">
+                                    Professional Skills
+                                </span>
+                                <h4 class="font-display font-bold text-slate-900 text-sm sm:text-base">
+                                    Administrative Assistant Course
+                                </h4>
+                                <p class="text-xs font-semibold text-slate-600">Platzi</p>
+                            </div>
+                            <span class="shrink-0 px-2.5 py-1 bg-amber-50 text-amber-800 text-[11px] font-bold rounded-full"
+                                  data-lang-es="En curso / In Progress" data-lang-en="In Progress">
+                                En curso
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right: Education Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100"
+                              data-lang-es="Base Académica" data-lang-en="Academic Base">
+                            Base Académica
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2"
+                            data-lang-es="Formación Académica" data-lang-en="Education">
+                            Formación Académica
+                        </h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        
+                        <!-- Education 01: Law -->
+                        <div class="p-6 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+                            <span class="text-[10px] font-extrabold uppercase text-slate-600 bg-slate-100 px-2 py-0.5 rounded">
+                                Academic Qualification
+                            </span>
+                            <h4 class="font-display font-bold text-slate-900 text-base">
+                                Derecho / Law
+                            </h4>
+                            <p class="text-xs font-bold text-brand-600">4 Semestres Completados / 4 Semesters Completed</p>
+                            <p class="text-xs text-slate-500">Universidad El Bosque — Bogotá</p>
+                            <p class="text-xs text-slate-600 pt-1" data-lang-es="Aporta habilidades avanzadas de análisis, síntesis, redacción formal y pensamiento crítico." data-lang-en="Provides advanced skills in analysis, document review, formal writing, and critical thinking.">
+                                Aporta habilidades avanzadas de análisis, síntesis, redacción formal y pensamiento crítico.
+                            </p>
+                        </div>
+
+                        <!-- Education 02: English Denver -->
+                        <div class="p-6 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+                            <span class="text-[10px] font-extrabold uppercase text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">
+                                Language Immersion
+                            </span>
+                            <h4 class="font-display font-bold text-slate-900 text-base">
+                                English Language Program
+                            </h4>
+                            <p class="text-xs font-semibold text-slate-600">Colorado School of English — Denver, CO</p>
+                            <p class="text-xs text-slate-600 pt-1" data-lang-es="Inmersión idiomática intensiva para desarrollo de fluidez profesional en entorno angloparlante." data-lang-en="Intensive language immersion program focused on professional fluency.">
+                                Inmersión idiomática intensiva para desarrollo de fluidez profesional en entorno angloparlante.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STRENGTHS & VALUE PROPOSITION SECTION -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <!-- Professional Strengths Badges -->
+            <div class="text-center space-y-6">
+                <h3 class="font-display font-extrabold text-2xl text-slate-900" data-lang-es="Fortalezas Profesionales" data-lang-en="Professional Strengths">
+                    Fortalezas Profesionales
+                </h3>
+                <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-folder-tree text-brand-600 mr-2"></i> Organization
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-magnifying-glass text-brand-600 mr-2"></i> Attention to Detail
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-comments text-brand-600 mr-2"></i> Bilingual Communication
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-users text-brand-600 mr-2"></i> Leadership Support
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-lightbulb text-brand-600 mr-2"></i> Problem Solving
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-clock text-brand-600 mr-2"></i> Time Management
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-sliders text-brand-600 mr-2"></i> Process Improvement
+                    </span>
+                    <span class="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-800 hover:text-brand-700 rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-sm border border-slate-200">
+                        <i class="fa-solid fa-laptop-house text-brand-600 mr-2"></i> Remote Collaboration
+                    </span>
+                </div>
+            </div>
+
+            <!-- Why Work With Me Highlight Banner -->
+            <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-8 sm:p-12 text-white shadow-xl text-center space-y-4 max-w-5xl mx-auto">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-400" data-lang-es="Propuesta de Valor" data-lang-en="Value Proposition">Propuesta de Valor</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold"
+                    data-lang-es="Más que una asistente: una persona que organiza y hace que las cosas sucedan."
+                    data-lang-en="More than an assistant: someone who helps make things happen.">
+                    Más que una asistente: una persona que organiza y hace que las cosas sucedan.
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"
+                   data-lang-es="Combino organización, pensamiento operativo, herramientas digitales, comunicación e inteligencia artificial para ayudar a profesionales a trabajar de manera más clara, organizada y eficiente."
+                   data-lang-en="I combine organization, operational thinking, digital tools, communication, and AI to help professionals work in a clearer, more organized, and more efficient way.">
+                    Combino organización, pensamiento operativo, herramientas digitales, comunicación e inteligencia artificial para ayudar a profesionales a trabajar de manera más clara, organizada y eficiente.
+                </p>
+            </div>
+
+            <!-- Ideal Fit List -->
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="text-center">
+                    <h3 class="font-display font-extrabold text-xl text-slate-900" data-lang-es="Puedo aportar valor especialmente en:" data-lang-en="I can add value especially to:">
+                        Puedo aportar valor especialmente en:
+                    </h3>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs font-bold text-slate-800">
+                        <i class="fa-solid fa-scale-balanced text-brand-600 block text-lg mb-2"></i>
+                        <span data-lang-es="Abogados y Profesionales Independientes" data-lang-en="Lawyers & Independent Professionals">Abogados y Profesionales Independientes</span>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs font-bold text-slate-800">
+                        <i class="fa-solid fa-[#fa-user-tie] fa-user-tie text-brand-600 block text-lg mb-2"></i>
+                        <span data-lang-es="Ejecutivos y Emprendedores" data-lang-en="Executives & Entrepreneurs">Ejecutivos y Emprendedores</span>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs font-bold text-slate-800">
+                        <i class="fa-solid fa-globe text-brand-600 block text-lg mb-2"></i>
+                        <span data-lang-es="U.S.-based Remote Teams" data-lang-en="U.S.-based Remote Teams">U.S.-based Remote Teams</span>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs font-bold text-slate-800">
+                        <i class="fa-solid fa-rocket text-brand-600 block text-lg mb-2"></i>
+                        <span data-lang-es="Startups & Empresas en Crecimiento" data-lang-en="Startups & Growing Businesses">Startups & Empresas en Crecimiento</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION & CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl space-y-8">
+                
+                <div class="text-center space-y-3">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100" data-lang-es="Contacto Directo" data-lang-en="Direct Contact">
+                        Contacto Directo
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900" data-lang-es="¿Trabajamos juntos?" data-lang-en="Let's Work Together">
+                        ¿Trabajamos juntos?
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-xl mx-auto"
+                       data-lang-es="Si necesitas apoyo para organizar tus operaciones, gestionar tareas, estructurar procesos o aprovechar mejor las herramientas digitales y la inteligencia artificial, hablemos."
+                       data-lang-en="If you need support organizing your operations, managing tasks, structuring processes, or making better use of digital tools and AI, let's connect.">
+                        Si necesitas apoyo para organizar tus operaciones, gestionar tareas, estructurar procesos o aprovechar mejor las herramientas digitales y la inteligencia artificial, hablemos.
+                    </p>
+                </div>
+
+                <!-- Contact Action Buttons Cluster -->
+                <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+                    <button onclick="copyContactEmail()" class="px-6 py-3.5 bg-slate-900 hover:bg-brand-600 text-white font-semibold rounded-xl shadow-md transition-all text-sm flex items-center gap-2">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copy-email-text" data-lang-es="Copiar Email Profesional" data-lang-en="Copy Professional Email">Copiar Email Profesional</span>
+                    </button>
+                    <button onclick="openCvModal()" class="px-6 py-3.5 bg-brand-50 hover:bg-brand-100 text-brand-700 font-semibold rounded-xl border border-brand-200 transition-all text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span data-lang-es="Ver / Descargar CV Completo" data-lang-en="View / Download Full CV">Ver / Descargar CV Completo</span>
+                    </button>
+                </div>
+
+                <!-- Contact Notes -->
+                <div class="text-center text-xs text-slate-500 pt-4 border-t border-slate-100">
+                    <p><i class="fa-solid fa-shield-halved text-emerald-600 mr-1"></i> <span data-lang-es="Ubicación: Colombia · Disponible para trabajo remoto internacional en horarios flexible / US Timezones." data-lang-en="Location: Colombia · Available for international remote work in US Timezones.">Ubicación: Colombia · Disponible para trabajo remoto internacional.</span></p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 bg-slate-900 text-slate-400 text-xs border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                <span class="font-display font-bold text-white">PAULA CATALINA CUERVO AVENDAÑO</span>
+                <span class="text-slate-500 ml-2">© 2026. All Rights Reserved.</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span data-lang-es="Professional Assistant · Digital Operations · AI Productivity" data-lang-en="Professional Assistant · Digital Operations · AI Productivity">Professional Assistant · Digital Operations</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: CV VIEWER & DOWNLOAD MODAL -->
+    <div id="cv-modal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden border border-slate-200">
+            
+            <!-- Modal Header -->
+            <div class="p-4 sm:p-6 bg-slate-900 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-file-pdf text-brand-400 text-2xl"></i>
+                    <div>
+                        <h3 class="font-display font-bold text-base sm:text-lg">Paula Catalina Cuervo Avendaño - Curriculum Vitae</h3>
+                        <p class="text-xs text-slate-400" data-lang-es="Vista Previa de Documento Oficial" data-lang-en="Official Executive Document Preview">Vista Previa de Documento Oficial</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="window.print()" class="px-3 py-1.5 bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold rounded-lg flex items-center gap-1.5 transition-colors">
+                        <i class="fa-solid fa-print"></i>
+                        <span data-lang-es="Imprimir / PDF" data-lang-en="Print / PDF">Imprimir / PDF</span>
+                    </button>
+                    <button onclick="closeCvModal()" class="p-2 text-slate-400 hover:text-white text-lg">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Modal Printable Content Body -->
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-6 text-slate-800 text-sm" id="printable-cv">
+                
+                <!-- Printable CV Header -->
+                <div class="border-b border-slate-300 pb-6 text-center space-y-2">
+                    <h1 class="font-display font-extrabold text-2xl text-slate-900">PAULA CATALINA CUERVO AVENDAÑO</h1>
+                    <p class="font-bold text-brand-700 text-sm">Professional Assistant · Digital Operations · Executive Support · AI Productivity</p>
+                    <p class="text-xs text-slate-600">Colombia · Remote | English B2+ · Spanish Native | U.S. Customer Support Experience</p>
+                </div>
+
+                <!-- CV Section: Summary -->
+                <div class="space-y-2">
+                    <h2 class="font-display font-bold text-slate-900 text-sm uppercase tracking-wider border-b border-slate-200 pb-1">Perfil Profesional / Executive Summary</h2>
+                    <p class="text-xs text-slate-700 leading-relaxed">
+                        Profesional orientada a la organización, las operaciones y la tecnología, con experiencia en soporte ejecutivo y administrativo, coordinación de procesos, atención al cliente, CRM, gestión de tareas y apoyo a equipos. Manejo fluido de herramientas digitales (ClickUp, Slack, Notion, Google Workspace, Microsoft 365, CRM) e Inteligencia Artificial para la optimización de procesos y productividad. Experiencia profesional brindando soporte a clientes en inglés en entornos internacionales vinculados a EE. UU.
+                    </p>
+                </div>
+
+                <!-- CV Section: Experience -->
+                <div class="space-y-3">
+                    <h2 class="font-display font-bold text-slate-900 text-sm uppercase tracking-wider border-b border-slate-200 pb-1">Experiencia Profesional</h2>
+                    
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-bold text-xs">
+                            <span>Arthur Phi SAS — Chief of Staff / Operations & Digital Support</span>
+                            <span>Colombia / Remoto</span>
+                        </div>
+                        <p class="text-xs text-slate-600">Soporte ejecutivo y coordinación operacional. Implementación de workflows en ClickUp, Notion y Slack. Gestión de prioridades y seguimiento a equipos de trabajo.</p>
+                    </div>
+
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-bold text-xs">
+                            <span>Avanza Digital Marketing LLC — Virtual Assistant & CRM Support</span>
+                            <span>Abril 2026 – Presente</span>
+                        </div>
+                        <p class="text-xs text-slate-600">Soporte administrativo remoto, agendamiento de citas, gestión de pipeline comercial en CRM y seguimiento activo a más de 70 clientes potenciales.</p>
+                    </div>
+
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-bold text-xs">
+                            <span>Hill Seven LLC — Customer Support / Customer Service (U.S. Environment)</span>
+                            <span>Experiencia EE. UU.</span>
+                        </div>
+                        <p class="text-xs text-slate-600">Atención profesional a clientes en idioma inglés, seguimiento de requerimientos y resolución de casos en entorno internacional.</p>
+                    </div>
+
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-bold text-xs">
+                            <span>Mundo Hermosa Mujeres S.A. — Wholesale Sales & Client Support Specialist</span>
+                            <span>Oct 2025 – Ene 2026</span>
+                        </div>
+                        <p class="text-xs text-slate-600">Atención a cuentas mayoristas internacionales, gestión de pedidos y seguimiento comercial.</p>
+                    </div>
+                </div>
+
+                <!-- CV Section: Certifications & Education -->
+                <div class="grid grid-cols-2 gap-4 pt-2">
+                    <div>
+                        <h2 class="font-display font-bold text-slate-900 text-xs uppercase tracking-wider border-b border-slate-200 pb-1 mb-2">Formación</h2>
+                        <ul class="text-xs space-y-1 text-slate-700">
+                            <li>• Derecho (4 Semestres Completados) — Universidad El Bosque</li>
+                            <li>• English Language Program — Colorado School of English (Denver)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-slate-900 text-xs uppercase tracking-wider border-b border-slate-200 pb-1 mb-2">Certificaciones</h2>
+                        <ul class="text-xs space-y-1 text-slate-700">
+                            <li>• AWS Artificial Intelligence Program</li>
+                            <li>• AWS Cloud Computing Program</li>
+                            <li>• Automatiza tu trabajo con IA — Aztec Academy</li>
+                            <li>• Administrative Assistant Course — Platzi (En curso)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="p-4 bg-slate-100 border-t border-slate-200 text-right">
+                <button onclick="closeCvModal()" class="px-5 py-2 bg-slate-800 text-white font-semibold rounded-lg text-xs">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: PORTFOLIO ARCHITECTURE DETAILS MODAL -->
+    <div id="portfolio-modal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 space-y-6 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <span class="text-xs font-extrabold uppercase text-brand-600 bg-brand-50 px-2.5 py-1 rounded">
+                    Portfolio Structure Detail
+                </span>
+                <button onclick="closePortfolioModal()" class="text-slate-400 hover:text-slate-800 text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div id="portfolio-modal-content" class="space-y-4">
+                <!-- Dynamic Content injected via JS -->
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 text-right">
+                <button onclick="closePortfolioModal()" class="px-5 py-2 bg-slate-900 text-white font-semibold rounded-lg text-xs">
+                    Entendido / Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT APP LOGIC -->
+    <script>
+        // Current App State
+        let currentLang = 'es';
+
+        // Initialize UI on window load
+        window.onload = function() {
+            setLanguage('es');
+            setupMobileMenu();
+        };
+
+        // Mobile Drawer Toggle
+        function setupMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-drawer');
+            const links = document.querySelectorAll('.mobile-link');
+
+            if (btn && drawer) {
+                btn.addEventListener('click', () => {
+                    drawer.classList.toggle('hidden');
+                });
+
+                links.forEach(link => {
+                    link.addEventListener('click', () => {
+                        drawer.classList.add('hidden');
+                    });
+                });
+            }
+        }
+
+        // Bilingual Language Switching Function
+        function setLanguage(lang) {
+            currentLang = lang;
+
+            // Update Desktop Pills Active State
+            const esBtn = document.getElementById('lang-es-btn');
+            const enBtn = document.getElementById('lang-en-btn');
+
+            if (lang === 'es') {
+                esBtn.className = "px-3 py-1.5 rounded-full transition-all duration-200 bg-white text-slate-900 shadow-sm";
+                enBtn.className = "px-3 py-1.5 rounded-full transition-all duration-200 text-slate-500 hover:text-slate-900";
+            } else {
+                enBtn.className = "px-3 py-1.5 rounded-full transition-all duration-200 bg-white text-slate-900 shadow-sm";
+                esBtn.className = "px-3 py-1.5 rounded-full transition-all duration-200 text-slate-500 hover:text-slate-900";
+            }
+
+            // Update Elements with data-lang-es & data-lang-en attributes
+            const langElements = document.querySelectorAll('[data-lang-es][data-lang-en]');
+            langElements.forEach(el => {
+                if (lang === 'es') {
+                    el.innerText = el.getAttribute('data-lang-es');
+                } else {
+                    el.innerText = el.getAttribute('data-lang-en');
+                }
+            });
+        }
+
+        // Modal Handlers: CV Viewer
+        function openCvModal() {
+            document.getElementById('cv-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCvModal() {
+            document.getElementById('cv-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Copy Email Mock Functionality
+        function copyContactEmail() {
+            const tempInput = document.createElement("input");
+            tempInput.value = "paulacatalina.cuervo@gmail.com";
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            const btnText = document.getElementById('copy-email-text');
+            const originalEs = btnText.getAttribute('data-lang-es');
+            const originalEn = btnText.getAttribute('data-lang-en');
+
+            btnText.innerText = (currentLang === 'es') ? "¡Email Copiado al Portapapeles!" : "Email Copied to Clipboard!";
+            
+            setTimeout(() => {
+                btnText.innerText = (currentLang === 'es') ? originalEs : originalEn;
+            }, 3000);
+        }
+
+        // Portfolio System Details Modal Data
+        const portfolioData = {
+            clickup: {
+                title: "ClickUp Workflow Organization",
+                descEs: "Estructura completa de tableros Kanban, listas de tareas por sprint, tags de urgencia, automatizaciones de notificación y asignación clara de entregables para equipos directivos.",
+                descEn: "Complete Kanban board architecture, sprint task lists, urgency tagging, automated notification rules, and clear deliverable accountability for executive teams."
+            },
+            digital: {
+                title: "Digital Operations Ecosystem",
+                descEs: "Ecosistema interconectado donde Notion actúa como base del conocimiento, ClickUp administra la ejecución operacional y Slack/Google Workspace mantienen comunicación en tiempo real.",
+                descEn: "Connected workspace ecosystem where Notion serves as central documentation, ClickUp drives task execution, and Slack/Google Workspace facilitate daily team communication."
+            },
+            crm: {
+                title: "CRM Lead Pipeline Architecture",
+                descEs: "Estructura de pipeline para más de 70 prospectos activos con etapas claras de prospección, agendamiento de citas, llamadas de seguimiento y registro de notas de clientes.",
+                descEn: "Pipeline architecture for 70+ active prospects featuring prospect tracking stages, appointment booking workflows, call follow-ups, and interaction logging."
+            },
+            ai: {
+                title: "AI-Assisted Operations & Prompting",
+                descEs: "Prompt engineering aplicado para síntesis de minutas de reuniones, investigación acelerada de antecedentes, estructuración de manuales de procedimientos y redacción técnica en inglés.",
+                descEn: "Applied prompt engineering for meeting summary extraction, rapid background research, procedural manual generation, and formal English draft writing."
+            },
+            admin: {
+                title: "Executive Calendar & Priority Frameworks",
+                descEs: "Matriz de priorización para agendas ejecutivas, control de tiempo bloqueado para tareas estratégicas, organización de viajes y administración de archivos digitales.",
+                descEn: "Executive time-blocking and calendar matrix, strategic task priority management, travel coordination, and digital document archiving system."
+            }
+        };
+
+        function openPortfolioModal(key) {
+            const item = portfolioData[key];
+            if (!item) return;
+
+            const content = document.getElementById('portfolio-modal-content');
+            const desc = (currentLang === 'es') ? item.descEs : item.descEn;
+
+            content.innerHTML = `
+                <h3 class="font-display font-bold text-xl text-slate-900">${item.title}</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">${desc}</p>
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs font-mono text-slate-700 space-y-1">
+                    <p class="font-bold text-brand-600">// Architecture Status</p>
+                    <p>• Verified Operational Model</p>
+                    <p>• Portfolio Demonstration Ready</p>
+                </div>
+            `;
+
+            document.getElementById('portfolio-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePortfolioModal() {
+            document.getElementById('portfolio-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>
